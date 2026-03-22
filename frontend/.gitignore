@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+out/
+
+# Angular
+.angular/
+.ng_pkg_cache/
+*.ngfactory.ts
+*.ngstyle.ts
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode
+launch.json
+settings.json
+tasks.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+.env
+.env.local
+.env.*.local
+npm-debug.log
+yarn-error.log
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# Cache
+.eslintcache
